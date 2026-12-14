@@ -1,0 +1,18 @@
+# cocotb + Icarus Verilog: the board drivers (board/cores.py) against the RTL
+#   make -f Makefile.drivers TOPLEVEL=dmm_par_axil     and     make -f Makefile.drivers TOPLEVEL=quant_mlp_axil
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+TOPLEVEL ?= dmm_par_axil
+W13 := $(abspath ../../09_rtl_reference_cores)
+R := $(abspath ../rtl)
+VERILOG_SOURCES = $(R)/axil_bridge.v $(R)/lane_ram.v $(R)/dmm_par.v $(R)/dmm_par_axil.v $(R)/quant_mlp.v $(R)/quant_mlp_axil.v
+MODULE = test_board_drivers
+SIM_BUILD = sim_build_drivers_$(TOPLEVEL)
+P ?= 8
+COMPILE_ARGS += -g2012
+ifeq ($(TOPLEVEL),dmm_par_axil)
+COMPILE_ARGS += -Pdmm_par_axil.P=$(P) -Pdmm_par_axil.NMAX=64 -Pdmm_par_axil.GMAX=256
+endif
+export P TOPLEVEL
+export PYTHONPATH := $(abspath ..):$(W13)/tb:$(PYTHONPATH)
+include $(shell cocotb-config --makefiles)/Makefile.sim

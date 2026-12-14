@@ -1,0 +1,66 @@
+# --- data, caches, models (never commit) ---
+*.zip
+*.tar.gz
+*.npz
+*.npy
+*.pt
+*.pth
+*.onnx
+*.xmodel
+*.h5
+*.mat
+1512427*
+cache/
+external_raw/
+external/
+audit_out*/
+check_week1/
+runs*/
+vitis_ai_work*/
+board_bundle*/
+board_kit*/
+board_emulated*/
+board_results*/
+power_z2/
+# --- run outputs (written next to the code; the repository root is the work folder) ---
+logs/
+results_*/
+selection*/
+mlp_fixed/
+mp_sweep/
+e_table/
+characterisation/
+bench/
+biblio_out/
+scopus_csv/
+figures_out/
+*_run.log
+nohup.out
+# --- Vivado / FPGA build outputs ---
+overlays/
+vivado_reports/
+*.bit
+*.hwh
+*.xsa
+*.jou
+*.log
+.Xil/
+*_prj/
+# --- simulation ---
+sim_build*/
+results.xml
+*.vcd
+*.fst
+# --- Python / editors ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+# --- secrets ---
+.env
+*.lic
+gurobi.lic

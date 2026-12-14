@@ -1,0 +1,12 @@
+# cocotb + Icarus Verilog: make -f Makefile.mlp
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(abspath ../rtl/quant_mlp.v)
+TOPLEVEL = quant_mlp
+MODULE = test_mlp
+SIM_BUILD = sim_build_mlp
+COMPILE_ARGS += -g2012 -Pquant_mlp.KMAX=64 -Pquant_mlp.ACC=$(ACC)
+ACC ?= 24
+export ACC
+export PYTHONPATH := $(abspath ..):$(PYTHONPATH)
+include $(shell cocotb-config --makefiles)/Makefile.sim

@@ -1,0 +1,14 @@
+# cocotb + Icarus Verilog: make -f Makefile.axil_dmm   (dmm_par behind the AXI4-Lite bridge, P=8)
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+W13 := $(abspath ../../09_rtl_reference_cores)
+VERILOG_SOURCES = $(abspath ../rtl/axil_bridge.v) $(abspath ../rtl/lane_ram.v) $(abspath ../rtl/dmm_par.v) $(abspath ../rtl/dmm_par_axil.v)
+TOPLEVEL = dmm_par_axil
+MODULE = test_axil_dmm
+SIM_BUILD = sim_build_axil_dmm
+P ?= 8
+XF ?= 22
+COMPILE_ARGS += -g2012 -Pdmm_par_axil.P=$(P) -Pdmm_par_axil.NMAX=128 -Pdmm_par_axil.GMAX=1024 -Pdmm_par_axil.XF=$(XF)
+export P XF
+export PYTHONPATH := $(abspath ..):$(W13)/tb:$(PYTHONPATH)
+include $(shell cocotb-config --makefiles)/Makefile.sim

@@ -1,0 +1,1979 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Mon Dec 14 15:33:26 2026
+| Host         : (removed)
+| Command      : report_timing_summary -max_paths 10 -file <build>/overlays/z2_P4/timing.rpt
+| Design       : memcomp_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (0)
+6. checking no_output_delay (0)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (0)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (0)
+-------------------------------
+ There are 0 ports with no output delay specified.
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      0.273        0.000                      0                33536        0.019        0.000                      0                33536       11.250        0.000                       0                 13884  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock       Waveform(ns)       Period(ns)      Frequency(MHz)
+-----       ------------       ----------      --------------
+clk_fpga_0  {0.000 12.500}     25.000          40.000          
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk_fpga_0          0.273        0.000                      0                33536        0.019        0.000                      0                33536       11.250        0.000                       0                 13884  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_fpga_0
+  To Clock:  clk_fpga_0
+
+Setup :            0  Failing Endpoints,  Worst Slack        0.273ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.019ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack       11.250ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.273ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.942ns  (logic 14.180ns (59.226%)  route 9.762ns (40.774%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.001ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.875ns = ( 27.875 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.484    26.232    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X30Y139        LUT5 (Prop_lut5_I2_O)        0.313    26.545 r  memcomp_i/mlp/inst/core/hq_reg_0_31_2_2_i_1/O
+                         net (fo=2, routed)           0.520    27.065    memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/D
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.696    27.875    memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/WCLK
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/DP/CLK
+                         clock pessimism              0.247    28.122    
+                         clock uncertainty           -0.377    27.745    
+    SLICE_X30Y138        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.407    27.338    memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/DP
+  -------------------------------------------------------------------
+                         required time                         27.338    
+                         arrival time                         -27.065    
+  -------------------------------------------------------------------
+                         slack                                  0.273    
+
+Slack (MET) :             0.282ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        24.132ns  (logic 14.180ns (58.761%)  route 9.952ns (41.239%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.002ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.874ns = ( 27.874 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.626    26.374    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X31Y138        LUT5 (Prop_lut5_I2_O)        0.313    26.687 r  memcomp_i/mlp/inst/core/hq_reg_0_31_4_4_i_1/O
+                         net (fo=2, routed)           0.568    27.255    memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/D
+    SLICE_X30Y137        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.695    27.874    memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/WCLK
+    SLICE_X30Y137        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/SP/CLK
+                         clock pessimism              0.247    28.121    
+                         clock uncertainty           -0.377    27.744    
+    SLICE_X30Y137        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.208    27.536    memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/SP
+  -------------------------------------------------------------------
+                         required time                         27.536    
+                         arrival time                         -27.255    
+  -------------------------------------------------------------------
+                         slack                                  0.282    
+
+Slack (MET) :             0.354ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_6_6/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.861ns  (logic 14.180ns (59.429%)  route 9.681ns (40.571%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.002ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.874ns = ( 27.874 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.592    26.340    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X31Y138        LUT5 (Prop_lut5_I2_O)        0.313    26.653 r  memcomp_i/mlp/inst/core/hq_reg_0_31_6_6_i_1/O
+                         net (fo=2, routed)           0.331    26.984    memcomp_i/mlp/inst/core/hq_reg_0_31_6_6/D
+    SLICE_X30Y137        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_6_6/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.695    27.874    memcomp_i/mlp/inst/core/hq_reg_0_31_6_6/WCLK
+    SLICE_X30Y137        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_6_6/DP/CLK
+                         clock pessimism              0.247    28.121    
+                         clock uncertainty           -0.377    27.744    
+    SLICE_X30Y137        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.407    27.337    memcomp_i/mlp/inst/core/hq_reg_0_31_6_6/DP
+  -------------------------------------------------------------------
+                         required time                         27.337    
+                         arrival time                         -26.984    
+  -------------------------------------------------------------------
+                         slack                                  0.354    
+
+Slack (MET) :             0.430ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.942ns  (logic 14.180ns (59.225%)  route 9.762ns (40.775%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.002ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.874ns = ( 27.874 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.626    26.374    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X31Y138        LUT5 (Prop_lut5_I2_O)        0.313    26.687 r  memcomp_i/mlp/inst/core/hq_reg_0_31_4_4_i_1/O
+                         net (fo=2, routed)           0.378    27.065    memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/D
+    SLICE_X30Y137        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.695    27.874    memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/WCLK
+    SLICE_X30Y137        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/DP/CLK
+                         clock pessimism              0.247    28.121    
+                         clock uncertainty           -0.377    27.744    
+    SLICE_X30Y137        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.249    27.495    memcomp_i/mlp/inst/core/hq_reg_0_31_4_4/DP
+  -------------------------------------------------------------------
+                         required time                         27.495    
+                         arrival time                         -27.065    
+  -------------------------------------------------------------------
+                         slack                                  0.430    
+
+Slack (MET) :             0.441ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_0_0/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.932ns  (logic 14.180ns (59.250%)  route 9.752ns (40.750%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.001ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.875ns = ( 27.875 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.462    26.210    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X30Y139        LUT5 (Prop_lut5_I4_O)        0.313    26.523 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_1/O
+                         net (fo=2, routed)           0.533    27.055    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0/D
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.696    27.875    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0/WCLK
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0/DP/CLK
+                         clock pessimism              0.247    28.122    
+                         clock uncertainty           -0.377    27.745    
+    SLICE_X30Y138        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.249    27.496    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0/DP
+  -------------------------------------------------------------------
+                         required time                         27.496    
+                         arrival time                         -27.055    
+  -------------------------------------------------------------------
+                         slack                                  0.441    
+
+Slack (MET) :             0.451ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.914ns  (logic 14.180ns (59.297%)  route 9.734ns (40.703%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.001ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.875ns = ( 27.875 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.494    26.242    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X30Y139        LUT5 (Prop_lut5_I2_O)        0.313    26.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_3_3_i_1/O
+                         net (fo=2, routed)           0.482    27.037    memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/D
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.696    27.875    memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/WCLK
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/DP/CLK
+                         clock pessimism              0.247    28.122    
+                         clock uncertainty           -0.377    27.745    
+    SLICE_X30Y138        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.258    27.487    memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/DP
+  -------------------------------------------------------------------
+                         required time                         27.487    
+                         arrival time                         -27.037    
+  -------------------------------------------------------------------
+                         slack                                  0.451    
+
+Slack (MET) :             0.454ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_1_1/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.931ns  (logic 14.180ns (59.254%)  route 9.751ns (40.746%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.001ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.875ns = ( 27.875 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.473    26.221    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X30Y139        LUT5 (Prop_lut5_I2_O)        0.313    26.534 r  memcomp_i/mlp/inst/core/hq_reg_0_31_1_1_i_1/O
+                         net (fo=2, routed)           0.520    27.054    memcomp_i/mlp/inst/core/hq_reg_0_31_1_1/D
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_1_1/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.696    27.875    memcomp_i/mlp/inst/core/hq_reg_0_31_1_1/WCLK
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_1_1/DP/CLK
+                         clock pessimism              0.247    28.122    
+                         clock uncertainty           -0.377    27.745    
+    SLICE_X30Y138        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.238    27.507    memcomp_i/mlp/inst/core/hq_reg_0_31_1_1/DP
+  -------------------------------------------------------------------
+                         required time                         27.507    
+                         arrival time                         -27.054    
+  -------------------------------------------------------------------
+                         slack                                  0.454    
+
+Slack (MET) :             0.473ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_7_7/DP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.890ns  (logic 14.180ns (59.355%)  route 9.710ns (40.645%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.002ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.874ns = ( 27.874 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.470    26.218    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X31Y138        LUT5 (Prop_lut5_I2_O)        0.313    26.531 r  memcomp_i/mlp/inst/core/hq_reg_0_31_7_7_i_1/O
+                         net (fo=2, routed)           0.482    27.013    memcomp_i/mlp/inst/core/hq_reg_0_31_7_7/D
+    SLICE_X30Y137        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_7_7/DP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.695    27.874    memcomp_i/mlp/inst/core/hq_reg_0_31_7_7/WCLK
+    SLICE_X30Y137        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_7_7/DP/CLK
+                         clock pessimism              0.247    28.121    
+                         clock uncertainty           -0.377    27.744    
+    SLICE_X30Y137        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.258    27.486    memcomp_i/mlp/inst/core/hq_reg_0_31_7_7/DP
+  -------------------------------------------------------------------
+                         required time                         27.486    
+                         arrival time                         -27.013    
+  -------------------------------------------------------------------
+                         slack                                  0.473    
+
+Slack (MET) :             0.481ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.914ns  (logic 14.180ns (59.297%)  route 9.734ns (40.703%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.001ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.875ns = ( 27.875 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.494    26.242    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X30Y139        LUT5 (Prop_lut5_I2_O)        0.313    26.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_3_3_i_1/O
+                         net (fo=2, routed)           0.482    27.037    memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/D
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.696    27.875    memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/WCLK
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/SP/CLK
+                         clock pessimism              0.247    28.122    
+                         clock uncertainty           -0.377    27.745    
+    SLICE_X30Y138        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.228    27.517    memcomp_i/mlp/inst/core/hq_reg_0_31_3_3/SP
+  -------------------------------------------------------------------
+                         required time                         27.517    
+                         arrival time                         -27.037    
+  -------------------------------------------------------------------
+                         slack                                  0.481    
+
+Slack (MET) :             0.495ns  (required time - arrival time)
+  Source:                 memcomp_i/mlp/inst/core/acc_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/SP/I
+                            (rising edge-triggered cell RAMD32 clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            25.000ns  (clk_fpga_0 rise@25.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        23.942ns  (logic 14.180ns (59.226%)  route 9.762ns (40.774%))
+  Logic Levels:           28  (CARRY4=16 DSP48E1=3 LUT2=2 LUT3=2 LUT4=1 LUT5=2 LUT6=2)
+  Clock Path Skew:        -0.001ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.875ns = ( 27.875 - 25.000 ) 
+    Source Clock Delay      (SCD):    3.123ns
+    Clock Pessimism Removal (CPR):    0.247ns
+  Clock Uncertainty:      0.377ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.750ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.829     3.123    memcomp_i/mlp/inst/core/aclk
+    SLICE_X41Y128        FDRE                                         r  memcomp_i/mlp/inst/core/acc_reg[3]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y128        FDRE (Prop_fdre_C_Q)         0.456     3.579 f  memcomp_i/mlp/inst/core/acc_reg[3]/Q
+                         net (fo=10, routed)          0.681     4.260    memcomp_i/mlp/inst/core/acc_reg_n_0_[3]
+    SLICE_X40Y126        LUT2 (Prop_lut2_I1_O)        0.124     4.384 r  memcomp_i/mlp/inst/core/p_1_out_i_84/O
+                         net (fo=1, routed)           0.000     4.384    memcomp_i/mlp/inst/core/p_1_out_i_84_n_0
+    SLICE_X40Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     4.934 r  memcomp_i/mlp/inst/core/p_1_out_i_69/CO[3]
+                         net (fo=1, routed)           0.000     4.934    memcomp_i/mlp/inst/core/p_1_out_i_69_n_0
+    SLICE_X40Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.048 r  memcomp_i/mlp/inst/core/p_1_out_i_60/CO[3]
+                         net (fo=1, routed)           0.000     5.048    memcomp_i/mlp/inst/core/p_1_out_i_60_n_0
+    SLICE_X40Y128        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.162 r  memcomp_i/mlp/inst/core/p_1_out_i_51/CO[3]
+                         net (fo=1, routed)           0.000     5.162    memcomp_i/mlp/inst/core/p_1_out_i_51_n_0
+    SLICE_X40Y129        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.276 r  memcomp_i/mlp/inst/core/p_1_out_i_42/CO[3]
+                         net (fo=1, routed)           0.000     5.276    memcomp_i/mlp/inst/core/p_1_out_i_42_n_0
+    SLICE_X40Y130        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.390 r  memcomp_i/mlp/inst/core/p_1_out_i_33/CO[3]
+                         net (fo=1, routed)           0.000     5.390    memcomp_i/mlp/inst/core/p_1_out_i_33_n_0
+    SLICE_X40Y131        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.504 r  memcomp_i/mlp/inst/core/p_1_out_i_24/CO[3]
+                         net (fo=1, routed)           0.000     5.504    memcomp_i/mlp/inst/core/p_1_out_i_24_n_0
+    SLICE_X40Y132        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.618 r  memcomp_i/mlp/inst/core/p_1_out_i_15/CO[3]
+                         net (fo=1, routed)           0.000     5.618    memcomp_i/mlp/inst/core/p_1_out_i_15_n_0
+    SLICE_X40Y133        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.732 r  memcomp_i/mlp/inst/core/p_1_out_i_14/CO[3]
+                         net (fo=64, routed)          1.223     6.955    memcomp_i/mlp/inst/core/p_1_out_i_14_n_0
+    SLICE_X38Y129        LUT2 (Prop_lut2_I1_O)        0.117     7.072 r  memcomp_i/mlp/inst/core/p_1_out__0_i_10/O
+                         net (fo=2, routed)           0.849     7.921    memcomp_i/mlp/inst/core/relu[24]
+    DSP48_X2Y51          DSP48E1 (Prop_dsp48e1_A[7]_PCOUT[47])
+                                                      4.260    12.181 r  memcomp_i/mlp/inst/core/p_1_out__0/PCOUT[47]
+                         net (fo=1, routed)           0.002    12.183    memcomp_i/mlp/inst/core/p_1_out__0_n_106
+    DSP48_X2Y52          DSP48E1 (Prop_dsp48e1_PCIN[47]_PCOUT[47])
+                                                      1.713    13.896 r  memcomp_i/mlp/inst/core/p_1_out__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    13.898    memcomp_i/mlp/inst/core/p_1_out__1_n_106
+    DSP48_X2Y53          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[1])
+                                                      1.518    15.416 r  memcomp_i/mlp/inst/core/p_1_out__2/P[1]
+                         net (fo=3, routed)           0.988    16.404    memcomp_i/mlp/inst/core/p_1_out__2_n_104
+    SLICE_X35Y131        LUT3 (Prop_lut3_I2_O)        0.149    16.553 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86/O
+                         net (fo=2, routed)           0.645    17.198    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_86_n_0
+    SLICE_X35Y132        LUT4 (Prop_lut4_I3_O)        0.332    17.530 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90/O
+                         net (fo=1, routed)           0.000    17.530    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_90_n_0
+    SLICE_X35Y132        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    18.062 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28/CO[3]
+                         net (fo=1, routed)           0.000    18.062    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_28_n_0
+    SLICE_X35Y133        CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223    18.285 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_9/O[0]
+                         net (fo=2, routed)           0.751    19.036    memcomp_i/mlp/inst/core/p_1_out__7[57]
+    SLICE_X34Y133        CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.695    19.731 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7/CO[3]
+                         net (fo=1, routed)           0.000    19.731    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_7_n_0
+    SLICE_X34Y134        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.315    20.046 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3/O[3]
+                         net (fo=72, routed)          1.042    21.087    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_3_n_4
+    SLICE_X31Y134        LUT5 (Prop_lut5_I4_O)        0.301    21.388 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324/O
+                         net (fo=4, routed)           0.841    22.229    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_324_n_0
+    SLICE_X27Y136        LUT6 (Prop_lut6_I5_O)        0.326    22.555 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289/O
+                         net (fo=2, routed)           0.656    23.211    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_289_n_0
+    SLICE_X27Y136        LUT3 (Prop_lut3_I2_O)        0.150    23.361 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252/O
+                         net (fo=2, routed)           0.591    23.951    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_252_n_0
+    SLICE_X27Y137        LUT6 (Prop_lut6_I4_O)        0.326    24.277 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190/O
+                         net (fo=1, routed)           0.489    24.766    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_190_n_0
+    SLICE_X29Y137        CARRY4 (Prop_carry4_DI[0]_CO[3])
+                                                      0.526    25.292 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103/CO[3]
+                         net (fo=1, routed)           0.000    25.292    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_103_n_0
+    SLICE_X29Y138        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.406 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63/CO[3]
+                         net (fo=1, routed)           0.000    25.406    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_63_n_0
+    SLICE_X29Y139        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    25.520 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20/CO[3]
+                         net (fo=1, routed)           0.000    25.520    memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_20_n_0
+    SLICE_X29Y140        CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228    25.748 r  memcomp_i/mlp/inst/core/hq_reg_0_31_0_0_i_6/CO[2]
+                         net (fo=8, routed)           0.484    26.232    memcomp_i/mlp/inst/core/p_1_in2_in
+    SLICE_X30Y139        LUT5 (Prop_lut5_I2_O)        0.313    26.545 r  memcomp_i/mlp/inst/core/hq_reg_0_31_2_2_i_1/O
+                         net (fo=2, routed)           0.520    27.065    memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/D
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/SP/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     25.000    25.000 r  
+    PS7_X0Y0             PS7                          0.000    25.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    26.088    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    26.179 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       1.696    27.875    memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/WCLK
+    SLICE_X30Y138        RAMD32                                       r  memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/SP/CLK
+                         clock pessimism              0.247    28.122    
+                         clock uncertainty           -0.377    27.745    
+    SLICE_X30Y138        RAMD32 (Setup_ramd32_CLK_I)
+                                                     -0.185    27.560    memcomp_i/mlp/inst/core/hq_reg_0_31_2_2/SP
+  -------------------------------------------------------------------
+                         required time                         27.560    
+                         arrival time                         -27.065    
+  -------------------------------------------------------------------
+                         slack                                  0.495    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.019ns  (arrival time - required time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.377ns  (logic 0.128ns (33.909%)  route 0.249ns (66.091%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.349ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.297ns
+    Source Clock Delay      (SCD):    0.913ns
+    Clock Pessimism Removal (CPR):    0.035ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.577     0.913    <hidden>
+    SLICE_X29Y97         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X29Y97         FDRE (Prop_fdre_C_Q)         0.128     1.041 r  <hidden>
+                         net (fo=1, routed)           0.249     1.290    <hidden>
+    SLICE_X30Y102        FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.931     1.297    <hidden>
+    SLICE_X30Y102        FDRE                                         r  <hidden>
+                         clock pessimism             -0.035     1.262    
+    SLICE_X30Y102        FDRE (Hold_fdre_C_D)         0.009     1.271    <hidden>
+  -------------------------------------------------------------------
+                         required time                         -1.271    
+                         arrival time                           1.290    
+  -------------------------------------------------------------------
+                         slack                                  0.019    
+
+Slack (MET) :             0.030ns  (arrival time - required time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/dmm/inst/u/bridge/wdata_q_reg[17]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.269ns  (logic 0.141ns (52.503%)  route 0.128ns (47.497%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.180ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.192ns
+    Source Clock Delay      (SCD):    0.977ns
+    Clock Pessimism Removal (CPR):    0.035ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.641     0.977    <hidden>
+    SLICE_X33Y100        FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y100        FDRE (Prop_fdre_C_Q)         0.141     1.118 r  <hidden>
+                         net (fo=2, routed)           0.128     1.246    memcomp_i/dmm/inst/u/bridge/s_axi_wdata[17]
+    SLICE_X34Y99         FDRE                                         r  memcomp_i/dmm/inst/u/bridge/wdata_q_reg[17]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.826     1.192    memcomp_i/dmm/inst/u/bridge/aclk
+    SLICE_X34Y99         FDRE                                         r  memcomp_i/dmm/inst/u/bridge/wdata_q_reg[17]/C
+                         clock pessimism             -0.035     1.157    
+    SLICE_X34Y99         FDRE (Hold_fdre_C_D)         0.059     1.216    memcomp_i/dmm/inst/u/bridge/wdata_q_reg[17]
+  -------------------------------------------------------------------
+                         required time                         -1.216    
+                         arrival time                           1.246    
+  -------------------------------------------------------------------
+                         slack                                  0.030    
+
+Slack (MET) :             0.067ns  (arrival time - required time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/dmm/inst/u/bridge/wdata_q_reg[26]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.299ns  (logic 0.141ns (47.164%)  route 0.158ns (52.836%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.180ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.192ns
+    Source Clock Delay      (SCD):    0.977ns
+    Clock Pessimism Removal (CPR):    0.035ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.641     0.977    <hidden>
+    SLICE_X35Y101        FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y101        FDRE (Prop_fdre_C_Q)         0.141     1.118 r  <hidden>
+                         net (fo=2, routed)           0.158     1.276    memcomp_i/dmm/inst/u/bridge/s_axi_wdata[26]
+    SLICE_X34Y99         FDRE                                         r  memcomp_i/dmm/inst/u/bridge/wdata_q_reg[26]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.826     1.192    memcomp_i/dmm/inst/u/bridge/aclk
+    SLICE_X34Y99         FDRE                                         r  memcomp_i/dmm/inst/u/bridge/wdata_q_reg[26]/C
+                         clock pessimism             -0.035     1.157    
+    SLICE_X34Y99         FDRE (Hold_fdre_C_D)         0.052     1.209    memcomp_i/dmm/inst/u/bridge/wdata_q_reg[26]
+  -------------------------------------------------------------------
+                         required time                         -1.209    
+                         arrival time                           1.276    
+  -------------------------------------------------------------------
+                         slack                                  0.067    
+
+Slack (MET) :             0.070ns  (arrival time - required time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/bridge/wdata_q_reg[12]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.462ns  (logic 0.141ns (30.548%)  route 0.321ns (69.452%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.345ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.275ns
+    Source Clock Delay      (SCD):    0.895ns
+    Clock Pessimism Removal (CPR):    0.035ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.559     0.895    <hidden>
+    SLICE_X35Y98         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y98         FDRE (Prop_fdre_C_Q)         0.141     1.036 r  <hidden>
+                         net (fo=2, routed)           0.321     1.356    memcomp_i/mlp/inst/bridge/s_axi_wdata[12]
+    SLICE_X35Y111        FDRE                                         r  memcomp_i/mlp/inst/bridge/wdata_q_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.909     1.275    memcomp_i/mlp/inst/bridge/aclk
+    SLICE_X35Y111        FDRE                                         r  memcomp_i/mlp/inst/bridge/wdata_q_reg[12]/C
+                         clock pessimism             -0.035     1.240    
+    SLICE_X35Y111        FDRE (Hold_fdre_C_D)         0.046     1.286    memcomp_i/mlp/inst/bridge/wdata_q_reg[12]
+  -------------------------------------------------------------------
+                         required time                         -1.286    
+                         arrival time                           1.356    
+  -------------------------------------------------------------------
+                         slack                                  0.070    
+
+Slack (MET) :             0.084ns  (arrival time - required time)
+  Source:                 memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMA/WADR4
+                            (rising edge-triggered cell RAMD64E clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.315ns  (logic 0.141ns (44.775%)  route 0.174ns (55.225%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.031ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.271ns
+    Source Clock Delay      (SCD):    0.972ns
+    Clock Pessimism Removal (CPR):    0.268ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.636     0.972    memcomp_i/mlp/inst/bridge/aclk
+    SLICE_X33Y115        FDRE                                         r  memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y115        FDRE (Prop_fdre_C_Q)         0.141     1.113 r  memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/Q
+                         net (fo=603, routed)         0.174     1.287    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/ADDRD4
+    SLICE_X34Y115        RAMD64E                                      r  memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMA/WADR4
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.905     1.271    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/WCLK
+    SLICE_X34Y115        RAMD64E                                      r  memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMA/CLK
+                         clock pessimism             -0.268     1.003    
+    SLICE_X34Y115        RAMD64E (Hold_ramd64e_CLK_WADR4)
+                                                      0.200     1.203    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMA
+  -------------------------------------------------------------------
+                         required time                         -1.203    
+                         arrival time                           1.287    
+  -------------------------------------------------------------------
+                         slack                                  0.084    
+
+Slack (MET) :             0.084ns  (arrival time - required time)
+  Source:                 memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMB/WADR4
+                            (rising edge-triggered cell RAMD64E clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.315ns  (logic 0.141ns (44.775%)  route 0.174ns (55.225%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.031ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.271ns
+    Source Clock Delay      (SCD):    0.972ns
+    Clock Pessimism Removal (CPR):    0.268ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.636     0.972    memcomp_i/mlp/inst/bridge/aclk
+    SLICE_X33Y115        FDRE                                         r  memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y115        FDRE (Prop_fdre_C_Q)         0.141     1.113 r  memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/Q
+                         net (fo=603, routed)         0.174     1.287    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/ADDRD4
+    SLICE_X34Y115        RAMD64E                                      r  memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMB/WADR4
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.905     1.271    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/WCLK
+    SLICE_X34Y115        RAMD64E                                      r  memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMB/CLK
+                         clock pessimism             -0.268     1.003    
+    SLICE_X34Y115        RAMD64E (Hold_ramd64e_CLK_WADR4)
+                                                      0.200     1.203    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMB
+  -------------------------------------------------------------------
+                         required time                         -1.203    
+                         arrival time                           1.287    
+  -------------------------------------------------------------------
+                         slack                                  0.084    
+
+Slack (MET) :             0.084ns  (arrival time - required time)
+  Source:                 memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMC/WADR4
+                            (rising edge-triggered cell RAMD64E clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.315ns  (logic 0.141ns (44.775%)  route 0.174ns (55.225%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.031ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.271ns
+    Source Clock Delay      (SCD):    0.972ns
+    Clock Pessimism Removal (CPR):    0.268ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.636     0.972    memcomp_i/mlp/inst/bridge/aclk
+    SLICE_X33Y115        FDRE                                         r  memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y115        FDRE (Prop_fdre_C_Q)         0.141     1.113 r  memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/Q
+                         net (fo=603, routed)         0.174     1.287    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/ADDRD4
+    SLICE_X34Y115        RAMD64E                                      r  memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMC/WADR4
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.905     1.271    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/WCLK
+    SLICE_X34Y115        RAMD64E                                      r  memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMC/CLK
+                         clock pessimism             -0.268     1.003    
+    SLICE_X34Y115        RAMD64E (Hold_ramd64e_CLK_WADR4)
+                                                      0.200     1.203    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMC
+  -------------------------------------------------------------------
+                         required time                         -1.203    
+                         arrival time                           1.287    
+  -------------------------------------------------------------------
+                         slack                                  0.084    
+
+Slack (MET) :             0.084ns  (arrival time - required time)
+  Source:                 memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMD/WADR4
+                            (rising edge-triggered cell RAMD64E clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.315ns  (logic 0.141ns (44.775%)  route 0.174ns (55.225%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.031ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.271ns
+    Source Clock Delay      (SCD):    0.972ns
+    Clock Pessimism Removal (CPR):    0.268ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.636     0.972    memcomp_i/mlp/inst/bridge/aclk
+    SLICE_X33Y115        FDRE                                         r  memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y115        FDRE (Prop_fdre_C_Q)         0.141     1.113 r  memcomp_i/mlp/inst/bridge/cfg_addr_reg[4]/Q
+                         net (fo=603, routed)         0.174     1.287    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/ADDRD4
+    SLICE_X34Y115        RAMD64E                                      r  memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMD/WADR4
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.905     1.271    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/WCLK
+    SLICE_X34Y115        RAMD64E                                      r  memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMD/CLK
+                         clock pessimism             -0.268     1.003    
+    SLICE_X34Y115        RAMD64E (Hold_ramd64e_CLK_WADR4)
+                                                      0.200     1.203    memcomp_i/mlp/inst/core/W1_reg_192_255_3_5/RAMD
+  -------------------------------------------------------------------
+                         required time                         -1.203    
+                         arrival time                           1.287    
+  -------------------------------------------------------------------
+                         slack                                  0.084    
+
+Slack (MET) :             0.085ns  (arrival time - required time)
+  Source:                 memcomp_i/dmm/inst/u/bridge/cfg_addr_reg[1]_rep__1/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/DP.HIGH/WADR1
+                            (rising edge-triggered cell RAMD64E clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.407ns  (logic 0.141ns (34.653%)  route 0.266ns (65.347%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.013ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.184ns
+    Source Clock Delay      (SCD):    0.890ns
+    Clock Pessimism Removal (CPR):    0.281ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.554     0.890    memcomp_i/dmm/inst/u/bridge/aclk
+    SLICE_X37Y19         FDRE                                         r  memcomp_i/dmm/inst/u/bridge/cfg_addr_reg[1]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y19         FDRE (Prop_fdre_C_Q)         0.141     1.031 r  memcomp_i/dmm/inst/u/bridge/cfg_addr_reg[1]_rep__1/Q
+                         net (fo=204, routed)         0.266     1.296    memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/A1
+    SLICE_X38Y20         RAMD64E                                      r  memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/DP.HIGH/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.818     1.184    memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/WCLK
+    SLICE_X38Y20         RAMD64E                                      r  memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/DP.HIGH/CLK
+                         clock pessimism             -0.281     0.903    
+    SLICE_X38Y20         RAMD64E (Hold_ramd64e_CLK_WADR1)
+                                                      0.309     1.212    memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/DP.HIGH
+  -------------------------------------------------------------------
+                         required time                         -1.212    
+                         arrival time                           1.296    
+  -------------------------------------------------------------------
+                         slack                                  0.085    
+
+Slack (MET) :             0.085ns  (arrival time - required time)
+  Source:                 memcomp_i/dmm/inst/u/bridge/cfg_addr_reg[1]_rep__1/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Destination:            memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/DP.LOW/WADR1
+                            (rising edge-triggered cell RAMD64E clocked by clk_fpga_0  {rise@0.000ns fall@12.500ns period=25.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.407ns  (logic 0.141ns (34.653%)  route 0.266ns (65.347%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.013ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.184ns
+    Source Clock Delay      (SCD):    0.890ns
+    Clock Pessimism Removal (CPR):    0.281ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.554     0.890    memcomp_i/dmm/inst/u/bridge/aclk
+    SLICE_X37Y19         FDRE                                         r  memcomp_i/dmm/inst/u/bridge/cfg_addr_reg[1]_rep__1/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y19         FDRE (Prop_fdre_C_Q)         0.141     1.031 r  memcomp_i/dmm/inst/u/bridge/cfg_addr_reg[1]_rep__1/Q
+                         net (fo=204, routed)         0.266     1.296    memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/A1
+    SLICE_X38Y20         RAMD64E                                      r  memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/DP.LOW/WADR1
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  memcomp_i/ps/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    memcomp_i/ps/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  memcomp_i/ps/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=13928, routed)       0.818     1.184    memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/WCLK
+    SLICE_X38Y20         RAMD64E                                      r  memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/DP.LOW/CLK
+                         clock pessimism             -0.281     0.903    
+    SLICE_X38Y20         RAMD64E (Hold_ramd64e_CLK_WADR1)
+                                                      0.309     1.212    memcomp_i/dmm/inst/u/core/D_reg_768_895_1_1/DP.LOW
+  -------------------------------------------------------------------
+                         required time                         -1.212    
+                         arrival time                           1.296    
+  -------------------------------------------------------------------
+                         slack                                  0.085    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_fpga_0
+Waveform(ns):       { 0.000 12.500 }
+Period(ns):         25.000
+Sources:            { memcomp_i/ps/inst/PS7_i/FCLKCLK[0] }
+
+Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location      Pin
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X3Y3   memcomp_i/dmm/inst/u/core/lane[0].cbuf/b.m_reg_0/CLKARDCLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X2Y4   memcomp_i/dmm/inst/u/core/lane[0].cbuf/b.m_reg_1/CLKARDCLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X4Y5   memcomp_i/dmm/inst/u/core/lane[0].cw/b.m_reg_0/CLKARDCLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X3Y2   memcomp_i/dmm/inst/u/core/lane[0].cw/b.m_reg_1/CLKARDCLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X3Y8   memcomp_i/dmm/inst/u/core/lane[0].cw/b.m_reg_2/CLKARDCLK
+Min Period        n/a     RAMB18E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB18_X2Y12  memcomp_i/dmm/inst/u/core/lane[0].cw/b.m_reg_3/CLKARDCLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X2Y8   memcomp_i/dmm/inst/u/core/lane[0].xl/b.m_reg_0/CLKARDCLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X2Y9   memcomp_i/dmm/inst/u/core/lane[0].xl/b.m_reg_1/CLKARDCLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X3Y7   memcomp_i/dmm/inst/u/core/lane[0].xl/b.m_reg_2/CLKARDCLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.944         25.000      22.056     RAMB36_X1Y6   memcomp_i/dmm/inst/u/core/lane[0].xl/b.m_reg_3/CLKARDCLK
+Low Pulse Width   Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/DP.HIGH/CLK
+Low Pulse Width   Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/DP.HIGH/CLK
+Low Pulse Width   Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/DP.LOW/CLK
+Low Pulse Width   Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/DP.LOW/CLK
+Low Pulse Width   Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/SP.HIGH/CLK
+Low Pulse Width   Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/SP.HIGH/CLK
+Low Pulse Width   Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/SP.LOW/CLK
+Low Pulse Width   Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/SP.LOW/CLK
+Low Pulse Width   Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X38Y24  memcomp_i/dmm/inst/u/core/D_reg_0_127_1_1/DP.HIGH/CLK
+Low Pulse Width   Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X38Y24  memcomp_i/dmm/inst/u/core/D_reg_0_127_1_1/DP.HIGH/CLK
+High Pulse Width  Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/DP.HIGH/CLK
+High Pulse Width  Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/DP.HIGH/CLK
+High Pulse Width  Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/DP.LOW/CLK
+High Pulse Width  Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/DP.LOW/CLK
+High Pulse Width  Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/SP.HIGH/CLK
+High Pulse Width  Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/SP.HIGH/CLK
+High Pulse Width  Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/SP.LOW/CLK
+High Pulse Width  Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X42Y21  memcomp_i/dmm/inst/u/core/D_reg_0_127_0_0/SP.LOW/CLK
+High Pulse Width  Slow    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X38Y24  memcomp_i/dmm/inst/u/core/D_reg_0_127_1_1/DP.HIGH/CLK
+High Pulse Width  Fast    RAMD64E/CLK         n/a            1.250         12.500      11.250     SLICE_X38Y24  memcomp_i/dmm/inst/u/core/D_reg_0_127_1_1/DP.HIGH/CLK
+
+
+

@@ -1,0 +1,12 @@
+# cocotb + Icarus Verilog: make -f Makefile.dmm
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(abspath ../rtl/dmm_core.v)
+TOPLEVEL = dmm_core
+MODULE = test_dmm
+SIM_BUILD = sim_build_dmm
+COMPILE_ARGS += -g2012 -Pdmm_core.NMAX=256 -Pdmm_core.MMAX=1536 -Pdmm_core.XF=$(XF)
+XF ?= 22
+export XF
+export PYTHONPATH := $(abspath ..):$(PYTHONPATH)
+include $(shell cocotb-config --makefiles)/Makefile.sim

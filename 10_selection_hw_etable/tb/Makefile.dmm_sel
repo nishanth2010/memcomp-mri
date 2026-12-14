@@ -1,0 +1,15 @@
+# cocotb + Icarus Verilog: make -f Makefile.dmm_sel   (needs sel_case.npz from selection_hw.py --dump-rtl-case)
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+W13 := $(abspath ../../09_rtl_reference_cores)
+VERILOG_SOURCES = $(W13)/rtl/dmm_core.v
+TOPLEVEL = dmm_core
+MODULE = test_dmm_sel
+SIM_BUILD = sim_build_dmm_sel
+COMPILE_ARGS += -g2012 -Pdmm_core.NMAX=$(NMAX) -Pdmm_core.MMAX=$(MMAX) -Pdmm_core.XF=$(XF)
+XF ?= 22
+NMAX ?= 192
+MMAX ?= 40000
+export XF
+export PYTHONPATH := $(abspath ..):$(W13)/tb:$(PYTHONPATH)
+include $(shell cocotb-config --makefiles)/Makefile.sim

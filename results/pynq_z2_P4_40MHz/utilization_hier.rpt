@@ -1,0 +1,58 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Mon Dec 14 15:33:18 2026
+| Host         : (removed)
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file <build>/overlays/z2_P4/utilization_hier.rpt
+| Design       : memcomp_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------+---------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|          Instance          |                          Module                         | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------+---------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| memcomp_wrapper            |                                                   (top) |      47186 |      46472 |     712 |    2 | 13023 |     44 |      4 |         95 |
+|   memcomp_i                |                                                 memcomp |      47186 |      46472 |     712 |    2 | 13023 |     44 |      4 |         95 |
+|     dmm                    |                                           memcomp_dmm_0 |      43754 |      43492 |     262 |    0 |  9475 |     44 |      4 |         88 |
+|       inst                 |                                   memcomp_dmm_0_dmm_ovl |      43754 |      43492 |     262 |    0 |  9475 |     44 |      4 |         88 |
+|         u                  |                              memcomp_dmm_0_dmm_par_axil |      43754 |      43492 |     262 |    0 |  9475 |     44 |      4 |         88 |
+|     mlp                    |                                           memcomp_mlp_0 |       2912 |       2462 |     450 |    0 |  2891 |      0 |      0 |          7 |
+|       inst                 |                            memcomp_mlp_0_quant_mlp_axil |       2912 |       2462 |     450 |    0 |  2891 |      0 |      0 |          7 |
+|         (inst)             |                            memcomp_mlp_0_quant_mlp_axil |          2 |          2 |       0 |    0 |     0 |      0 |      0 |          0 |
+|         bridge             |                               memcomp_mlp_0_axil_bridge |        306 |        306 |       0 |    0 |   244 |      0 |      0 |          0 |
+|         core               |                                 memcomp_mlp_0_quant_mlp |       2604 |       2154 |     450 |    0 |  2647 |      0 |      0 |          7 |
+|     ps                     |                                            memcomp_ps_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       inst                 | memcomp_ps_0_processing_system7_v5_5_processing_system7 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|     rst                    |                                           memcomp_rst_0 |         17 |         16 |       0 |    1 |    33 |      0 |      0 |          0 |
+|       U0                   |                            memcomp_rst_0_proc_sys_reset |         17 |         16 |       0 |    1 |    33 |      0 |      0 |          0 |
+|         (U0)               |                            memcomp_rst_0_proc_sys_reset |          0 |          0 |       0 |    0 |     1 |      0 |      0 |          0 |
+|         EXT_LPF            |                                       memcomp_rst_0_lpf |          5 |          4 |       0 |    1 |    17 |      0 |      0 |          0 |
+|         SEQ                |                              memcomp_rst_0_sequence_psr |         12 |         12 |       0 |    0 |    15 |      0 |      0 |          0 |
+|     sc                     |                                            memcomp_sc_0 |        504 |        503 |       0 |    1 |   624 |      0 |      0 |          0 |
+|       inst                 |                                    memcomp_sc_0_bd_c51a |        504 |        503 |       0 |    1 |   624 |      0 |      0 |          0 |
+|         clk_map            |                        memcomp_sc_0_clk_map_imp_1P5L380 |         13 |         12 |       0 |    1 |    22 |      0 |      0 |          0 |
+|         m00_exit_pipeline  |               memcomp_sc_0_m00_exit_pipeline_imp_A7D1E3 |         10 |         10 |       0 |    0 |     9 |      0 |      0 |          0 |
+|         m00_nodes          |                       memcomp_sc_0_m00_nodes_imp_WG5GFB |         25 |         25 |       0 |    0 |    27 |      0 |      0 |          0 |
+|         m00_sc2axi         |                           memcomp_sc_0_bd_c51a_m00s2a_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|         m01_exit_pipeline  |               memcomp_sc_0_m01_exit_pipeline_imp_EERN2J |         10 |         10 |       0 |    0 |     9 |      0 |      0 |          0 |
+|         m01_nodes          |                      memcomp_sc_0_m01_nodes_imp_1SX9KWH |         24 |         24 |       0 |    0 |    27 |      0 |      0 |          0 |
+|         m01_sc2axi         |                           memcomp_sc_0_bd_c51a_m01s2a_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|         s00_axi2sc         |                           memcomp_sc_0_bd_c51a_s00a2s_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|         s00_entry_pipeline |             memcomp_sc_0_s00_entry_pipeline_imp_1ALFUX4 |        317 |        317 |       0 |    0 |   351 |      0 |      0 |          0 |
+|         s00_nodes          |                      memcomp_sc_0_s00_nodes_imp_1DHEYC2 |         23 |         23 |       0 |    0 |    25 |      0 |      0 |          0 |
+|         switchboards       |                   memcomp_sc_0_switchboards_imp_1ODSXTY |         91 |         91 |       0 |    0 |   154 |      0 |      0 |          0 |
++----------------------------+---------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

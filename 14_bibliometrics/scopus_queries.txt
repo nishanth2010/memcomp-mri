@@ -1,0 +1,55 @@
+SCOPUS ADVANCED-SEARCH STRINGS  (scopus.com > Search > Advanced document search)
+Paste ONE block at a time. Every block already contains the 2020-2026 year limit,
+document types (article, conference paper, review) and English.
+After each search: Export > CSV > tick "Citation information", "Bibliographical
+information", "Abstract & keywords" > save with the FILE NAME shown.
+Put all CSV files in one folder:  <repo>/bibliometrics/scopus_csv/
+Write down the "documents found" number of each search in the table of the guide.
+
+=====================================================================
+THEME QUERIES (for the growth figure and the keyword map)
+=====================================================================
+
+--- T1  Digital memcomputing ---------------------------  file: T1_memcomputing.csv
+TITLE-ABS-KEY ( memcomput* OR "self-organizing logic gate*" OR "self-organising logic gate*" OR "self-organizing logic circuit*" OR "self-organising logic circuit*" ) AND PUBYEAR > 2019 AND PUBYEAR < 2027 AND ( DOCTYPE ( ar ) OR DOCTYPE ( cp ) OR DOCTYPE ( re ) ) AND LANGUAGE ( english )
+
+--- T2  FPGA / hardware solvers for combinatorial optimisation --  file: T2_fpga_optimisation.csv
+TITLE-ABS-KEY ( ( fpga* OR "field programmable gate array*" OR "hardware accelerat*" ) AND ( "ising machine*" OR qubo OR "quadratic unconstrained binary" OR "combinatorial optimization" OR "combinatorial optimisation" OR "max-sat" OR maxsat OR "SAT solver*" OR "satisfiability solver*" OR "simulated bifurcation" OR "simulated annealing" ) ) AND PUBYEAR > 2019 AND PUBYEAR < 2027 AND ( DOCTYPE ( ar ) OR DOCTYPE ( cp ) OR DOCTYPE ( re ) ) AND LANGUAGE ( english )
+
+--- T3  Fixed-point / low-bit FPGA computing ------------  file: T3_fixed_point_fpga.csv
+TITLE-ABS-KEY ( ( "fixed-point" OR "fixed point" OR "low-bit" OR "low-precision" OR "mixed-precision" OR quantiz* OR quantis* ) W/10 ( fpga* OR "field programmable gate array*" ) ) AND PUBYEAR > 2019 AND PUBYEAR < 2027 AND ( DOCTYPE ( ar ) OR DOCTYPE ( cp ) OR DOCTYPE ( re ) ) AND LANGUAGE ( english )
+
+--- T4  Hardware-aware CNN channel / feature selection --  file: T4_cnn_channel_selection.csv
+TITLE-ABS-KEY ( ( "channel pruning" OR "channel selection" OR "filter pruning" OR "structured pruning" OR "feature selection" ) AND ( cnn* OR "convolutional neural network*" ) AND ( "hardware-aware" OR "hardware aware" OR fpga* OR "edge device*" OR "resource-constrained" OR redundan* ) ) AND PUBYEAR > 2019 AND PUBYEAR < 2027 AND ( DOCTYPE ( ar ) OR DOCTYPE ( cp ) OR DOCTYPE ( re ) ) AND LANGUAGE ( english )
+
+--- T5  Brain-tumour MRI classification (deep learning) -  file: T5_brain_tumour_mri.csv
+TITLE-ABS-KEY ( ( "brain tumor*" OR "brain tumour*" OR glioma* OR meningioma* OR "pituitary tumor*" OR "pituitary tumour*" ) AND ( mri OR "magnetic resonance" ) AND classif* AND ( "deep learning" OR cnn* OR "convolutional neural network*" ) ) AND PUBYEAR > 2019 AND PUBYEAR < 2027 AND ( DOCTYPE ( ar ) OR DOCTYPE ( cp ) OR DOCTYPE ( re ) ) AND LANGUAGE ( english )
+   NOTE: T5 is large. If Scopus refuses the export, export it in two parts
+   (add  AND PUBYEAR < 2024  then  AND PUBYEAR > 2023 ) and save as
+   T5_part1.csv and T5_part2.csv. The script joins files with the same T5_ start.
+
+=====================================================================
+GAP QUERIES (small; they show which combinations are missing)
+=====================================================================
+
+--- G1  Memcomputing realised in hardware / FPGA ---------  file: G1_memcomp_hardware.csv
+TITLE-ABS-KEY ( memcomput* OR "self-organizing logic gate*" OR "self-organising logic gate*" ) AND TITLE-ABS-KEY ( fpga* OR "field programmable gate array*" OR asic OR "hardware implementation" OR "hardware accelerat*" OR "fixed-point" OR "fixed point" ) AND PUBYEAR > 2019 AND PUBYEAR < 2027
+
+--- G2  Memcomputing for feature selection / ML ---------  file: G2_memcomp_ml.csv
+TITLE-ABS-KEY ( memcomput* OR "self-organizing logic gate*" OR "self-organising logic gate*" ) AND TITLE-ABS-KEY ( "feature selection" OR "channel selection" OR pruning OR "neural network*" OR "machine learning" OR "deep learning" ) AND PUBYEAR > 2019 AND PUBYEAR < 2027
+
+--- G3  QUBO / Ising feature or channel selection -------  file: G3_qubo_feature_selection.csv
+TITLE-ABS-KEY ( qubo OR "quadratic unconstrained binary" OR "ising model" OR "ising machine*" ) AND TITLE-ABS-KEY ( "feature selection" OR "channel selection" OR "channel pruning" OR "filter pruning" ) AND PUBYEAR > 2019 AND PUBYEAR < 2027
+
+--- G4  Brain-tumour MRI classification on FPGA / edge --  file: G4_brain_tumour_fpga.csv
+TITLE-ABS-KEY ( "brain tumor*" OR "brain tumour*" OR glioma* OR meningioma* ) AND TITLE-ABS-KEY ( mri OR "magnetic resonance" ) AND TITLE-ABS-KEY ( fpga* OR "field programmable gate array*" OR "hardware accelerat*" OR "edge device*" OR "edge computing" ) AND PUBYEAR > 2019 AND PUBYEAR < 2027
+
+--- G5  Brain-tumour MRI with feature/channel selection on hardware --  file: G5_brain_tumour_selection_hw.csv
+TITLE-ABS-KEY ( "brain tumor*" OR "brain tumour*" OR glioma* OR meningioma* ) AND TITLE-ABS-KEY ( mri OR "magnetic resonance" ) AND TITLE-ABS-KEY ( "feature selection" OR "channel selection" OR pruning ) AND TITLE-ABS-KEY ( fpga* OR "hardware accelerat*" OR "fixed-point" OR quantiz* OR quantis* ) AND PUBYEAR > 2019 AND PUBYEAR < 2027
+
+--- G6  Memcomputing AND medical imaging / brain tumour --  file: G6_memcomp_medical.csv
+TITLE-ABS-KEY ( memcomput* OR "self-organizing logic gate*" OR "self-organising logic gate*" ) AND TITLE-ABS-KEY ( mri OR "magnetic resonance" OR "medical imag*" OR "brain tumor*" OR "brain tumour*" OR glioma* ) AND PUBYEAR > 2019 AND PUBYEAR < 2027
+
+If a gap query finds 0 documents, Scopus has nothing to export: create no file,
+and type 0 for it in the table of the guide (a zero is the evidence for the gap;
+the script prints "0 (no file)" for it).

@@ -1,0 +1,8 @@
+board zcu104
+part xczu7ev-ffvc1156-2-e
+board_part xilinx.com:zcu104:part0:1.1
+pl_clk_mhz 75
+dmm_generics NMAX 512 P 64 GMAX 1024 XF 22
+wns_ns 0.003
+build_s 2653
+vivado 2023.2

@@ -1,0 +1,4 @@
+# RTL simulation (cocotb + Icarus Verilog 12). Icarus itself: conda install -c conda-forge iverilog  (or apt install iverilog)
+cocotb==1.9.2
+pytest
+numpy>=1.24

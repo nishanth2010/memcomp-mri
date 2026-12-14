@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below (details will be completed after review)."
+title: "MEMCOMP-MRI: fixed-point digital memcomputing core for low-bit channel selection in FPGA brain-tumour MRI classification"
+type: software
+license: MIT
+authors:
+  - name: "The MEMCOMP-MRI authors"
+preferred-citation:
+  type: article
+  title: "A Fixed-Point Digital Memcomputing Core for Redundancy-Aware, Low-Bit Channel Selection in FPGA Brain-Tumour MRI Classification"
+  authors:
+    - name: "The MEMCOMP-MRI authors"
+  journal: "IEEE Transactions on Biomedical Circuits and Systems (submitted)"
+  year: 2027

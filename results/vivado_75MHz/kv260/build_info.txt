@@ -1,0 +1,8 @@
+board kv260
+part xck26-sfvc784-2LV-c
+board_part xilinx.com:kv260_som:part0:1.4
+pl_clk_mhz 75
+dmm_generics NMAX 256 P 32 RAM_CW ultra GMAX 2048 XF 22 RAM_XL ultra
+wns_ns 0.393
+build_s 1144
+vivado 2023.2

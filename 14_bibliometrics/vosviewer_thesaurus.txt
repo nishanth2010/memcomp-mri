@@ -1,0 +1,320 @@
+label	replace by
+memcomputing	digital memcomputing
+digital memcomputing machine	digital memcomputing
+digital memcomputing machines	digital memcomputing
+dmm	digital memcomputing
+dmms	digital memcomputing
+memcomputing machine	digital memcomputing
+memcomputing machines	digital memcomputing
+self-organizing logic gates	digital memcomputing
+self-organising logic gates	digital memcomputing
+self-organizing logic gate	digital memcomputing
+self-organizing logic circuits	digital memcomputing
+solg	digital memcomputing
+solgs	digital memcomputing
+field programmable gate array	fpga
+field programmable gate arrays	fpga
+field-programmable gate array	fpga
+field-programmable gate arrays	fpga
+fpgas	fpga
+fpga implementation	fpga
+fpga-based	fpga
+fpga design	fpga
+hardware accelerators	hardware accelerator
+hardware acceleration	hardware accelerator
+accelerator	hardware accelerator
+accelerators	hardware accelerator
+fixed point	fixed-point arithmetic
+fixed-point	fixed-point arithmetic
+fixed point arithmetic	fixed-point arithmetic
+fixed-point computation	fixed-point arithmetic
+fixed point computation	fixed-point arithmetic
+fixed-point representation	fixed-point arithmetic
+quantisation	quantization
+quantization (signal)	quantization
+network quantization	quantization
+model quantization	quantization
+low-bit quantization	quantization
+low-precision	quantization
+low precision	quantization
+mixed-precision	quantization
+mixed precision	quantization
+combinatorial optimisation	combinatorial optimization
+combinatorial optimization problems	combinatorial optimization
+combinatorial problem	combinatorial optimization
+combinatorial optimization problem	combinatorial optimization
+quadratic unconstrained binary optimization	qubo
+quadratic unconstrained binary optimisation	qubo
+qubo problem	qubo
+qubo problems	qubo
+ising machines	ising machine
+ising model	ising machine
+ising models	ising machine
+ising solver	ising machine
+coherent ising machine	ising machine
+maxsat	max-sat
+maximum satisfiability	max-sat
+max-2-sat	max-sat
+weighted max-sat	max-sat
+weighted maxsat	max-sat
+sat	boolean satisfiability
+satisfiability	boolean satisfiability
+satisfiability problem	boolean satisfiability
+sat solver	boolean satisfiability
+sat solvers	boolean satisfiability
+boolean satisfiability problem	boolean satisfiability
+computability and decidability	boolean satisfiability
+annealing	simulated annealing
+convolutional neural networks	convolutional neural network
+cnn	convolutional neural network
+cnns	convolutional neural network
+convolutional neural network (cnn)	convolutional neural network
+convolution neural network	convolutional neural network
+convolution	convolutional neural network
+convolutional networks	convolutional neural network
+deep convolutional neural network	convolutional neural network
+deep convolutional neural networks	convolutional neural network
+deep neural networks	deep learning
+deep neural network	deep learning
+learning systems	deep learning
+deep-learning	deep learning
+filter pruning	channel pruning
+structured pruning	channel pruning
+channel selection	channel pruning
+network pruning	channel pruning
+model pruning	channel pruning
+pruning	channel pruning
+model compression	channel pruning
+features selection	feature selection
+feature subset selection	feature selection
+feature extraction and selection	feature selection
+brain tumour	brain tumor
+brain tumors	brain tumor
+brain tumours	brain tumor
+brain neoplasm	brain tumor
+brain neoplasms	brain tumor
+brain cancer	brain tumor
+gliomas	glioma
+glioblastoma	glioma
+meningiomas	meningioma
+mri	magnetic resonance imaging
+mr imaging	magnetic resonance imaging
+magnetic resonance	magnetic resonance imaging
+nuclear magnetic resonance imaging	magnetic resonance imaging
+brain mri	magnetic resonance imaging
+mri images	magnetic resonance imaging
+mr images	magnetic resonance imaging
+image classification	classification
+classification (of information)	classification
+tumor classification	classification
+classifier	classification
+transfer-learning	transfer learning
+edge devices	edge computing
+edge device	edge computing
+edge ai	edge computing
+embedded systems	edge computing
+embedded system	edge computing
+energy efficient	energy efficiency
+energy-efficient	energy efficiency
+energy utilization	energy efficiency
+low power	energy efficiency
+low-power	energy efficiency
+medical image	medical imaging
+medical images	medical imaging
+medical image processing	medical imaging
+medical image analysis	medical imaging
+human	
+humans	
+article	
+controlled study	
+female	
+male	
+adult	
+diagnostic imaging	
+procedures	
+priority journal	
+algorithm	
+algorithms	
+major clinical study	
+retrospective study	
+diagnostic test accuracy study	
+sensitivity and specificity	
+diagnosis	
+image processing, computer-assisted	
+neuroimaging	
+middle aged	
+aged	
+nonhuman	
+diseases	
+tumors	
+computer simulation	
+accuracy	
+reproducibility	
+comparative study	
+machine learning	
+artificial intelligence	
+neural networks	
+neural networks, computer	
+computer aided diagnosis	
+computer-aided diagnosis	
+deep learning model	
+deep learning models	
+learning	
+performance	
+optimization	
+optimisation	
+state of the art	
+state-of-the-art methods	
+benchmarking	
+computational efficiency	
+integrated circuit design	
+field programmable gate arrays (fpga)	fpga
+logic gates	
+hardware	
+computer hardware	
+program processors	
+cost effectiveness	
+image enhancement	
+images classification	
+network architecture	
+learning algorithms	
+statistical tests	
+efficiency	
+features extraction	feature extraction
+extraction	feature extraction
+feature extraction methods	feature extraction
+programmable gate array	fpga
+field programmables	fpga
+field-programmable gate array (fpga)	fpga
+field programmable gate array (fpga)	fpga
+fpga deployment	fpga
+support vector machines	support vector machine
+support vectors machine	support vector machine
+svm	support vector machine
+mutual informations	mutual information
+brain tumor classifications	brain tumor
+tumour detection	brain tumor
+brain tumor classification	brain tumor
+brain tumour classification	brain tumor
+brain tumor detection	brain tumor
+brain tumour segmentation	brain tumor segmentation
+fixed points	fixed-point arithmetic
+fixed-point arithmetics	fixed-point arithmetic
+real- time	real-time systems
+real time systems	real-time systems
+real - time system	real-time systems
+real time	real-time systems
+real-time	real-time systems
+alzheimer disease	alzheimer's disease
+alzheimers disease	alzheimer's disease
+random forests	random forest
+genetic algorithms	genetic algorithm
+particle swarm optimization (pso)	particle swarm optimization
+pso	particle swarm optimization
+decision trees	decision tree
+electroencephalogram	electroencephalography
+eeg	electroencephalography
+auto encoders	autoencoder
+autoencoders	autoencoder
+attention mechanisms	attention mechanism
+objects detection	object detection
+images segmentations	image segmentation
+segmentation	image segmentation
+hardware implementations	hardware implementation
+acceleration	hardware accelerator
+low power electronics	energy efficiency
+electric power utilization	energy efficiency
+green computing	energy efficiency
+minimum redundancy-maximum relevances	mrmr
+minimum redundancy maximum relevance	mrmr
+minimum redundancy-maximum relevance	mrmr
+feature selection algorithm	feature selection
+feature selection methods	feature selection
+feature selection method	feature selection
+intrusion detection systems	intrusion detection
+intrusion detection system (ids)	intrusion detection
+intrusion detection system	intrusion detection
+memcomputing (mem)	digital memcomputing
+nonlinear dynamical system	nonlinear dynamical systems
+dynamical systems	nonlinear dynamical systems
+dynamical system	nonlinear dynamical systems
+post-training quantisation	post-training quantization
+machine-learning	
+neural-networks	
+brain	
+optimisations	
+classification algorithm	
+learning algorithm	
+learning models	
+computational modelling	
+task analysis	
+job analysis	
+semantics	
+economic and social effects	
+data handling	
+diagnostic accuracy	
+classification accuracy	
+iterative methods	
+computation theory	
+clinical article	
+training	
+prediction	
+decision making	
+network layers	
+computer circuits	
+timing circuits	
+digital storage	
+table lookup	
+signal receivers	
+nerve cell network	
+electrophysiology	
+interactive computer systems	
+automation	
+forecasting	
+signal processing	
+image processing	
+complex networks	
+features fusions	
+large dataset	
+multi-modal	
+computing technology	
+computer architecture	
+optimization algorithms	
+signal to noise ratio	
+mean square error	
+data acquisition	
+failure analysis	
+graphic methods	
+time domain analysis	
+frequency domain analysis	
+entropy	
+textures	
+brain modeling	
+brain mapping	
+computer assisted diagnosis	
+patient treatment	
+early diagnosis	
+noise	
+simulation	
+problem solving	
+digital arithmetic	
+programmable logic controllers	
+memory architecture	
+computer vision	
+data mining	
+receiver operating characteristic	
+cross validation	
+correlation methods	
+image quality	
+image reconstruction	
+image coding	
+decoding	
+neurons	
+pipeline processing systems	
+integrated circuits	
+semiconductor devices	
+degrees of freedom (mechanics)	
+ordinary differential equations	
+transfer of learning	transfer learning
+signal processing, computer-assisted	
+multiclass classification	multi-class classification

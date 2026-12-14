@@ -1,0 +1,10 @@
+# cocotb + Icarus Verilog: make -f Makefile.axil_mlp
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(abspath ../rtl/axil_bridge.v) $(abspath ../rtl/quant_mlp.v) $(abspath ../rtl/quant_mlp_axil.v)
+TOPLEVEL = quant_mlp_axil
+MODULE = test_axil_mlp
+SIM_BUILD = sim_build_axil_mlp
+COMPILE_ARGS += -g2012
+export PYTHONPATH := $(abspath ..):$(PYTHONPATH)
+include $(shell cocotb-config --makefiles)/Makefile.sim

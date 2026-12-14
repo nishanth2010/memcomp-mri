@@ -1,0 +1,9 @@
+board pynq-z2
+tag z2_P4
+part xc7z020clg400-1
+board_part 
+pl_clk_mhz 40
+dmm_generics NMAX 128 P 4 GMAX 4096 XF 22
+wns_ns 0.273
+build_s 829
+vivado 2024.2
