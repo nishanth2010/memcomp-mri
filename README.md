@@ -192,13 +192,22 @@ MEMCOMP_RESULTS=. FIG_OUT=figures_out python 15_paper_figures/hd_fig1.py   # lik
 
 ## Release assets
 
-These files are too large for git, or they are derived data. Attach them to a GitHub release, or make
-them on your own machine with the steps above:
+The GitHub release `v1.0-hw` holds the hardware files behind the paper's results:
 
-* `audit_out_v2/split_manifest.csv`: the frozen patient split (with its SHA-256)
-* trained model weights `runs_holdout/<arch>/seed*/outer*/` and the Vitis AI `.xmodel` files
-* `board_kit_z2.tar.gz` (`board_bundle.npz`, about 45 MB) and the Z2 overlay `memcomp.bit` / `memcomp.hwh`
-* KV260 / ZCU104 overlays (`.bit`, `.hwh`, `.xsa`)
+* `overlay_pynq_z2_P4_40MHz.zip`: the PYNQ-Z2 overlay used on the board (`memcomp.bit`, `.hwh`, `.xsa`, `build_info.txt`)
+* `board_results_pynq_z2_P4_40MHz.tar.gz`: the on-board run (report, JSON results, log, board embeddings)
+* `overlay_kv260_75MHz_postroute.zip`, `overlay_zcu104_75MHz_postroute.zip`: post-route overlays (not run on a board)
+
+The release does not include the split manifest, the trained weights, the Vitis AI `.xmodel` or the Z2
+board bundle (`board_bundle.npz`). You can regenerate them from the public data:
+
+* **Split:** steps 1-2 above rebuild `audit_out_v2/split_manifest.csv`. Check it against the SHA-256 given
+  there (`65e24932...eeaa52f7`).
+* **Weights:** the training scripts are seeded (seeds 0-2, 5 outer folds). Retrained weights reproduce
+  the reported metrics within run-to-run GPU nondeterminism, but they are not bit-identical.
+* **`.xmodel` and board bundle:** `11_fpga_parallel_core/run_gpu_workstation.sh` and
+  `12_board_pynq_z2/gpu_ws/make_z2_kit.sh` rebuild them from the retrained ResNet-18
+  (seed 0, outer fold 0).
 
 ## License
 
