@@ -191,13 +191,14 @@ MEMCOMP_RESULTS=. FIG_OUT=figures_out python 15_paper_figures/hd_fig1.py   # lik
 
 ## Release assets
 
-The Zenodo record of this code (release `v1.0`) also holds the hardware files behind the paper's results:
+The folder [`release_files`](release_files) holds the hardware files behind the paper's results. They are
+also part of the Zenodo archive of release `v1.0`:
 
 * `overlay_pynq_z2_P4_40MHz.zip`: the PYNQ-Z2 overlay used on the board (`memcomp.bit`, `.hwh`, `.xsa`, `build_info.txt`)
 * `board_results_pynq_z2_P4_40MHz.tar.gz`: the on-board run (report, JSON results, log, board embeddings)
 * `overlay_kv260_75MHz_postroute.zip`, `overlay_zcu104_75MHz_postroute.zip`: post-route overlays (not run on a board)
 
-The record does not include the split manifest, the trained weights, the Vitis AI `.xmodel` or the Z2
+The repository does not include the split manifest, the trained weights, the Vitis AI `.xmodel` or the Z2
 board bundle (`board_bundle.npz`). You can regenerate them from the public data:
 
 * **Split:** steps 1-2 above rebuild `audit_out_v2/split_manifest.csv`. Check it against the SHA-256 given
