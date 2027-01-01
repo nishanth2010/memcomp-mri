@@ -1,8 +1,7 @@
 # MEMCOMP-MRI: a fixed-point digital memcomputing core for low-bit channel selection in FPGA brain-tumour MRI classification
 
-Code for the manuscript *"A Fixed-Point Digital Memcomputing Core for Redundancy-Aware, Low-Bit Channel
-Selection in FPGA Brain-Tumour MRI Classification"* (submitted to IEEE Transactions on Biomedical Circuits
-and Systems).
+Code for the manuscript *"A Fixed-Point Digital Memcomputing Core for Redundancy-Aware, Low-Bit-Channel Selection in FPGA-Based Brain-Tumor MRI Classification"* (submitted to IEEE Transactions on Biomedical
+Circuits and Systems).
 
 The pipeline:
 
@@ -192,13 +191,13 @@ MEMCOMP_RESULTS=. FIG_OUT=figures_out python 15_paper_figures/hd_fig1.py   # lik
 
 ## Release assets
 
-The GitHub release `v1.0-hw` holds the hardware files behind the paper's results:
+The Zenodo record of this code (release `v1.0`) also holds the hardware files behind the paper's results:
 
 * `overlay_pynq_z2_P4_40MHz.zip`: the PYNQ-Z2 overlay used on the board (`memcomp.bit`, `.hwh`, `.xsa`, `build_info.txt`)
 * `board_results_pynq_z2_P4_40MHz.tar.gz`: the on-board run (report, JSON results, log, board embeddings)
 * `overlay_kv260_75MHz_postroute.zip`, `overlay_zcu104_75MHz_postroute.zip`: post-route overlays (not run on a board)
 
-The release does not include the split manifest, the trained weights, the Vitis AI `.xmodel` or the Z2
+The record does not include the split manifest, the trained weights, the Vitis AI `.xmodel` or the Z2
 board bundle (`board_bundle.npz`). You can regenerate them from the public data:
 
 * **Split:** steps 1-2 above rebuild `audit_out_v2/split_manifest.csv`. Check it against the SHA-256 given
@@ -211,8 +210,9 @@ board bundle (`board_bundle.npz`). You can regenerate them from the public data:
 
 ## License
 
-Code: MIT (see [`LICENSE`](LICENSE)). The datasets keep their own licences.
+Code: MIT (see [`LICENSE`](LICENSE)). The datasets keep their own licences. The Vivado reports and the
+AMD/Xilinx initialisation files inside the `.xsa` archives keep their own notices.
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). Full citation details will be added after review.
+See [`CITATION.cff`](CITATION.cff). Full citation details of the paper will be added after review.
