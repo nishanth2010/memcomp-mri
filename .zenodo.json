@@ -1,0 +1,41 @@
+{
+ "title": "MEMCOMP-MRI: fixed-point digital memcomputing core for low-bit channel selection in FPGA brain-tumour MRI classification (code, RTL and FPGA overlays)",
+ "upload_type": "software",
+ "language": "eng",
+ "access_right": "open",
+ "license": "MIT",
+ "creators": [
+  {
+   "name": "Shilpa, B. M.",
+   "affiliation": "Sri Krishna Institute of Technology, Bengaluru, India"
+  },
+  {
+   "name": "Shet, K. Sathisha",
+   "affiliation": "BITS Pilani, Rajasthan, India"
+  },
+  {
+   "name": "K. P., Ravikumar",
+   "affiliation": "JSS Academy of Technical Education, Bengaluru, India"
+  },
+  {
+   "name": "Hanumantharaju, M. C.",
+   "affiliation": "BMS Institute of Technology & Management, Bengaluru, India"
+  }
+ ],
+ "description": "<p>Code, Verilog RTL, testbenches and FPGA build files for the manuscript <em>A Fixed-Point Digital Memcomputing Core for Redundancy-Aware, Low-Bit-Channel Selection in FPGA-Based Brain-Tumor MRI Classification</em> (submitted to IEEE Transactions on Biomedical Circuits and Systems).</p><p>The record holds the source code, the frozen patient-split manifest, the PYNQ-Z2 overlay and on-board results, and the KV260 and ZCU104 overlays (post-route only, not run on a board). MRI data and trained weights are not included; the README explains how to obtain or regenerate them.</p>",
+ "keywords": [
+  "digital memcomputing",
+  "FPGA",
+  "QUBO",
+  "channel selection",
+  "brain tumor MRI",
+  "quantization"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.6084/m9.figshare.1512427",
+   "relation": "references",
+   "resource_type": "dataset"
+  }
+ ]
+}

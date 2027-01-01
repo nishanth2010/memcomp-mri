@@ -1,14 +1,35 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper below (details will be completed after review)."
+message: "If you use this code, please cite it and the paper below (paper details will be completed after review)."
 title: "MEMCOMP-MRI: fixed-point digital memcomputing core for low-bit channel selection in FPGA brain-tumour MRI classification"
 type: software
+version: "1.0"
 license: MIT
+repository-code: "https://github.com/nishanth2010/memcomp-mri"
 authors:
-  - name: "The MEMCOMP-MRI authors"
+  - family-names: "Shilpa"
+    given-names: "B. M."
+    affiliation: "Sri Krishna Institute of Technology, Bengaluru, India"
+  - family-names: "Shet"
+    given-names: "K. Sathisha"
+    affiliation: "BITS Pilani, Rajasthan, India"
+  - family-names: "K. P."
+    given-names: "Ravikumar"
+    affiliation: "JSS Academy of Technical Education, Bengaluru, India"
+  - family-names: "Hanumantharaju"
+    given-names: "M. C."
+    affiliation: "BMS Institute of Technology & Management, Bengaluru, India"
 preferred-citation:
   type: article
-  title: "A Fixed-Point Digital Memcomputing Core for Redundancy-Aware, Low-Bit Channel Selection in FPGA Brain-Tumour MRI Classification"
+  title: "A Fixed-Point Digital Memcomputing Core for Redundancy-Aware, Low-Bit-Channel Selection in FPGA-Based Brain-Tumor MRI Classification"
   authors:
-    - name: "The MEMCOMP-MRI authors"
-  journal: "IEEE Transactions on Biomedical Circuits and Systems (submitted)"
+    - family-names: "Shilpa"
+      given-names: "B. M."
+    - family-names: "Shet"
+      given-names: "K. Sathisha"
+    - family-names: "K. P."
+      given-names: "Ravikumar"
+    - family-names: "Hanumantharaju"
+      given-names: "M. C."
+  journal: "IEEE Transactions on Biomedical Circuits and Systems"
+  status: submitted
   year: 2027
