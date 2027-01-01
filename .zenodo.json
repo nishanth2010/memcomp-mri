@@ -22,7 +22,7 @@
    "affiliation": "BMS Institute of Technology & Management, Bengaluru, India"
   }
  ],
- "description": "<p>Code, Verilog RTL, testbenches and FPGA build files for the manuscript <em>A Fixed-Point Digital Memcomputing Core for Redundancy-Aware, Low-Bit-Channel Selection in FPGA-Based Brain-Tumor MRI Classification</em> (submitted to IEEE Transactions on Biomedical Circuits and Systems).</p><p>The record holds the full source archive, the PYNQ-Z2 overlay and on-board results, and the KV260 and ZCU104 overlays (post-route only, not run on a board). MRI data and trained weights are not included; the README explains how to obtain or regenerate them.</p>",
+ "description": "<p>Code, Verilog RTL, testbenches and FPGA build files for the manuscript <em>A Fixed-Point Digital Memcomputing Core for Redundancy-Aware, Low-Bit-Channel Selection in FPGA-Based Brain-Tumor MRI Classification</em> (submitted to IEEE Transactions on Biomedical Circuits and Systems).</p><p>The record holds the source code, the frozen patient-split manifest, the PYNQ-Z2 overlay and on-board results, and the KV260 and ZCU104 overlays (post-route only, not run on a board). MRI data and trained weights are not included; the README explains how to obtain or regenerate them.</p>",
  "keywords": [
   "digital memcomputing",
   "FPGA",

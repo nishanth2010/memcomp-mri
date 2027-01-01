@@ -18,7 +18,7 @@ Figshare brain-tumour set (Cheng et al., 2015). External validation uses screene
 The hardware results come from the PYNQ-Z2 (XC7Z020) board. KV260 and ZCU104 appear as Vivado post-route
 implementation results only.
 
-> **Data and weights are not in this repository.** See [Data](#data) and [Release assets](#release-assets).
+> **MRI data and weights are not in this repository.** See [Data](#data) and [Release assets](#release-assets).
 
 ---
 
@@ -45,6 +45,7 @@ next to the code folders, and `.gitignore` keeps them out of git.
 | Benchmarks / validation | [`13_external_validation_bench`](13_external_validation_bench) | E12 external validation (fetch, prepare, screen, evaluate), DMM characterisation (accuracy-to-solution, time-to-target, trap), x86 CPU/GPU latency and energy | E12, characterisation, platform comparison |
 | Literature | [`14_bibliometrics`](14_bibliometrics) | Scopus queries, VOSviewer thesaurus, bibliometric maps | Supp. bibliometric analysis |
 | Paper figures | [`15_paper_figures`](15_paper_figures) | Schematic and summary figures (system overview, datapath, design flow, block design, utilisation, characterisation, E12 re-selection) | Fig. 1, supp. figures |
+| Frozen split | [`split`](split) | The v2 patient-grouped split manifest, SHA-256 and duplicate-check report | Sec. Dataset & Protocol |
 | Reference outputs | [`results`](results) | Board report and Vivado reports behind the paper's hardware numbers | Hardware tables |
 
 Each numbered folder has a launcher (`run_*.sh`) or a short usage block at the top of each script. Folders
@@ -198,11 +199,14 @@ also part of the Zenodo archive of release `v1.0`:
 * `board_results_pynq_z2_P4_40MHz.tar.gz`: the on-board run (report, JSON results, log, board embeddings)
 * `overlay_kv260_75MHz_postroute.zip`, `overlay_zcu104_75MHz_postroute.zip`: post-route overlays (not run on a board)
 
-The repository does not include the split manifest, the trained weights, the Vitis AI `.xmodel` or the Z2
+The frozen patient split used in the paper is [`split/split_manifest.csv`](split/split_manifest.csv), with its
+SHA-256 and the duplicate-check report. It lists image numbers, patient IDs, labels and folds of the public
+Figshare set, and holds no image data.
+
+The repository does not include the trained weights, the Vitis AI `.xmodel` or the Z2
 board bundle (`board_bundle.npz`). You can regenerate them from the public data:
 
-* **Split:** steps 1-2 above rebuild `audit_out_v2/split_manifest.csv`. Check it against the SHA-256 given
-  there (`65e24932...eeaa52f7`).
+* **Split (optional):** steps 1-2 above also rebuild the manifest from the Figshare files, byte for byte.
 * **Weights:** the training scripts are seeded (seeds 0-2, 5 outer folds). Retrained weights reproduce
   the reported metrics within run-to-run GPU nondeterminism, but they are not bit-identical.
 * **`.xmodel` and board bundle:** `11_fpga_parallel_core/run_gpu_workstation.sh` and
